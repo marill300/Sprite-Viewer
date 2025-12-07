@@ -2,4 +2,4 @@ BUILD INSTRUCTIONS
 
 You open the terminal in the path and do the command:
 
-pyinstaller.exe --onefile --icon=my_icon.ico sprite_viewer.py
+pyinstaller --onefile --windowed --icon=my_icon.png --add-data "animations.py;." --add-data "exporter.py;." --add-data "gui.py;." sprite_viewer.py
